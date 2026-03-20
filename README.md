@@ -66,7 +66,7 @@ lib/
 ### Steps
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-repo/matrimonial-mobile.git
+   git clone https://github.com/Rilan-Dev/Matrimonial-Mobile_App.git
    cd matrimonial-mobile
    ```
 
@@ -106,12 +106,16 @@ The app interacts with **Supabase** for database and authentication. Key tables 
 
 ## 📸 Screenshots
 
-> **Note**: Replace these placeholders with actual screenshots from your device/emulator.
-
 | Splash & Login | Dashboard | Profile View |
 |:---:|:---:|:---:|
-| ![Login](https://via.placeholder.com/200x400?text=Login+Screen) | ![Dashboard](https://via.placeholder.com/200x400?text=Dashboard) | ![Profile](https://via.placeholder.com/200x400?text=Profile+View) |
+| ![Login](assets/screenshots/login_screen.svg) | ![Dashboard](assets/screenshots/dashboard.svg) | ![Profile](assets/screenshots/profile_view.svg) |
 | *Modern onboarding flow* | *Real-time stats & matches* | *Detailed user profile* |
+
+---
+
+## 🌐 Related Repositories
+
+- **Web Application**: [Matrimonial-Web-App](../Matrimonial-Web-App)
 
 ---
 
